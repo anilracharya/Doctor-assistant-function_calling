@@ -1,0 +1,10 @@
+com\doctorassistant\DBUtil.class
+com\doctorassistant\DoctorAssistant.class
+com\doctorassistant\OpenAIClient.class
+com\doctorassistant\Patient.class
+com\doctorassistant\dao\PatientDAO.class
+com\doctorassistant\Doctor.class
+com\doctorassistant\ToolResponseMessage.class
+com\doctorassistant\dao\AppointmentDAO.class
+com\doctorassistant\dao\DoctorDAO.class
+com\doctorassistant\FunctionSchemas.class
